@@ -1,0 +1,6 @@
+SpeechRecognition
+PyAudio
+pywin32
+requests
+edge-tts
+psutil
