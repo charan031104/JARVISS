@@ -1,0 +1,30 @@
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# JavaScript
+node_modules/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# Local databases
+*.db
+*.sqlite3
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
