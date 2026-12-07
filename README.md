@@ -80,8 +80,8 @@ The voice-processing loop runs in a background thread, while the Tkinter interfa
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/charan031104/JARVIS.git
-cd JARVIS
+git clone https://github.com/charan031104/JARVISS.git
+cd JARVISS
 ```
 
 ### 2. Install and run
@@ -97,7 +97,7 @@ The installer stops existing JARVIS Python processes, installs dependencies, cre
 To run without enabling automatic startup:
 
 ```bash
-python -m pip install SpeechRecognition PyAudio pywin32 requests edge-tts psutil
+python -m pip install -r requirements.txt
 python jarvis.py
 ```
 
@@ -175,6 +175,7 @@ JARVIS/
 ├── install_jarvis.bat      # Dependency installation and shortcut setup
 ├── uninstall_jarvis.bat    # Stops JARVIS and removes shortcuts
 ├── jarvis.bat              # Console-free Windows launcher
+├── requirements.txt       # Python dependencies
 ├── .gitignore              # Excludes environments, credentials and logs
 └── README.md               # Project documentation
 ```
